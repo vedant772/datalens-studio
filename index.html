@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DataLens Studio</title><link rel="stylesheet" href="/style.css"></head>
+<body><div class="layout"><aside><div class="brand"><span class="logo">◈</span><div>DataLens<small>STUDIO</small></div></div>
+<div class="nav-label">WORKSPACE</div><nav><button class="nav active" data-view="overview">▦ &nbsp; Overview</button><button class="nav" data-view="data">▤ &nbsp; Data explorer</button><button class="nav" data-view="profile">◫ &nbsp; Column profile</button></nav>
+<div class="aside-foot"><span class="live"></span> Local processing</div></aside>
+<main><div class="top"><span id="crumb">Workspace / Overview</span><span class="local"><i></i> Private workspace</span></div>
+<div class="content"><header><div><div class="eyebrow">ANALYTICS WORKSPACE</div><h1>Data overview</h1><p>Explore your dataset, uncover patterns and export findings.</p></div>
+<label class="upload">↑ &nbsp; Import CSV<input id="file" type="file" accept=".csv,text/csv"></label></header>
+<div id="message" role="status"></div>
+<div class="dataset"><div class="file-icon">▤</div><div><b id="filename">Sales sample</b><small id="dimensions"></small></div><button id="reset" class="ghost">Load sample</button></div>
+<div id="overview"><section class="metrics" id="metrics"></section>
+<section class="panel"><div class="panel-head"><div><div class="eyebrow">VISUAL EXPLORER</div><h2>Breakdown by category</h2></div></div>
+<div class="controls"><label>Group by<select id="group"></select></label><label>Sum of<select id="metric"></select></label></div><div id="chart"></div></section></div>
+<section class="panel" id="data"><div class="panel-head"><div><div class="eyebrow">DATA EXPLORER</div><h2>Records</h2></div><button class="ghost" id="export">↓ Export CSV</button></div>
+<div class="controls"><input id="search" placeholder="Search all columns…" aria-label="Search records"><select id="filter" aria-label="Filter category"></select><select id="filterValue" aria-label="Filter value" hidden></select></div>
+<div class="table-wrap"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div><div class="pagination"><span id="count"></span><div><button id="prev" class="ghost">Previous</button> <button id="next" class="ghost">Next</button></div></div></section>
+<section class="panel" id="profile"><div class="eyebrow">SCHEMA ANALYSIS</div><h2>Column profile</h2><div id="profiles"></div></section>
+</div></main></div><script type="module" src="/src/app.mjs"></script></body></html>
+
